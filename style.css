@@ -1,0 +1,47 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* Header background and text alignment */
+header {
+  background: #1d4ed8;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation links styling */
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Underline effect when hovering over links */
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main content card container */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer text styling */
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #555;
+  font-size: 14px;
+}
