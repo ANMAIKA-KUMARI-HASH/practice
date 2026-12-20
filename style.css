@@ -3,13 +3,13 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   line-height: 1.6;
-  background: #f5f7fb;
+  background: #f5f9fb;
   color: #222;
 }
 
 /* Header background and text alignment */
 header {
-  background: #1d4ed8;
+  background: #d81d30;
   color: #fff;
   padding: 20px;
   text-align: center;
@@ -19,8 +19,8 @@ header {
 nav a {
   color: #fff;
   margin: 0 12px;
-  text-decoration: none;
-  font-weight: bold;
+  text-decoration: navajowhite;
+  font-weight: bolder;
 }
 
 /* Underline effect when hovering over links */
